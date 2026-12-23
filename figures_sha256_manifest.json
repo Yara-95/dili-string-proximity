@@ -1,0 +1,12 @@
+{
+  "saved_at_utc": "2026-12-23T18:28:19.740244+00:00",
+  "source_dir": "outputs_figures",
+  "drive_dir": "/content/drive/MyDrive/dili_project/outputs_figures",
+  "files": {
+    "fig1_cohort_scaffold_audit.png": "dafeda041dc1ec0265993db3e1bd7ee9b4ff54d6242cd8591054f175c28cd8d8",
+    "fig2_cv_benchmark_comparison.png": "2367c6ee2e47bbd2fa52c7fe2f199f5863c95bf2b67c13c79390e2ab5f5798af",
+    "fig3_external_holdout_forest.png": "3da48b6b2600368ac7494a86508f8330c499172516ffa54fed73a4af1b11f089",
+    "fig4_network_delta_heatmap.png": "aeca6e5e7fc94f79214d953104f2a37d3d4b955b2bc741d20a4c239617ecfa1f",
+    "fig5_holdout_predictions_dist.png": "478c2e3b75ec2dbfbb6e638bb866829eb401fa7cc0a03af9c381c6a5ed151947"
+  }
+}

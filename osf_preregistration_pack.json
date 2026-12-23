@@ -1,0 +1,60 @@
+{
+  "target_journal": "Computational Toxicology (Subscription track, $0 APC)",
+  "random_seed": 42,
+  "datasets": {
+    "dilirank_v2_total": 1336,
+    "dilirank_v2_binary_train": 982,
+    "dilist_external_candidates": 743,
+    "overlap_disagreements": 25,
+    "revised_disagreements_documented": 21,
+    "total_audited_compounds": 2079,
+    "smiles_resolved": 1508
+  },
+  "network": {
+    "source": "STRING v12.0 (Homo sapiens, 9606)",
+    "primary_score_threshold": 700,
+    "filtered_edges_count": 473860,
+    "sensitivity_thresholds": [
+      400,
+      900
+    ],
+    "proximity_coverage_compounds": 1577
+  },
+  "features_audit": {
+    "baseline_active": [
+      "n_targets",
+      "has_targets"
+    ],
+    "baseline_missing_in_current_csv": [
+      "daily_dose_mg",
+      "logP",
+      "rule_of_two"
+    ],
+    "network_active": [
+      "n_targets",
+      "has_targets",
+      "net_dc",
+      "net_z",
+      "n_targets_in_string"
+    ]
+  },
+  "scaffold_audit_post_rdkit": {
+    "murcko_resolved": 1415,
+    "murcko_missing": 664,
+    "unique_scaffolds_total": 851,
+    "train_unique_scaffolds": 661,
+    "external_unique_scaffolds": 379,
+    "scaffold_overlap_count": 189,
+    "scaffold_groups_count": 1515,
+    "flagged_rows": 322,
+    "unflagged_rows": 1757
+  },
+  "leakage_controls": {
+    "split_strategy": "StratifiedGroupKFold on Bemis-Murcko scaffolds (n_splits=5)",
+    "external_validation_policy": "Single locked holdout evaluation after CV freeze",
+    "reporting_slices": [
+      "full_dilist_external_reference",
+      "scaffold_non_overlapping_subset (scaffold_leakage_flag == False)"
+    ]
+  }
+}
