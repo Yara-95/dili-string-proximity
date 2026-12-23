@@ -18,7 +18,7 @@ Reproducible computational workflow for predicting Drug-Induced Liver Injury (DI
 - `LICENSE` — MIT License for the repository code
 - `notebooks/dili_pipeline_consolidated.ipynb` — Consolidated Colab notebook (Phases 0–7)
 - `src/dili_pipeline_consolidated.py` — Standalone Python script equivalent
-- `outputs_phase4/` — `compounds_scaffold_audited.csv`, `cv_benchmark_scaffold.csv`, `osf_preregistration_pack.json`, `OSF_PREREGISTRATION.md`
+- `outputs/` — `compounds_scaffold_audited.csv`, `cv_benchmark_scaffold.csv`, `osf_preregistration_pack.json`, `OSF_PREREGISTRATION.md`
 - `outputs_figures/` — `fig1_cohort_scaffold_audit.png` through `fig5_holdout_predictions_dist.png` (PNG) and `figures_sha256_manifest.json`
 
 ## Integrity & Verification
