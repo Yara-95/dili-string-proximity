@@ -1,6 +1,6 @@
 # DILI Prediction via STRING v12.0 Network Proximity
 
-Reproducible computational workflow for predicting Drug-Induced Liver Injury (DILI) using human STRING v12.0 network proximity features alongside audited cohort and scaffold controls, prepared for *Computational Toxicology* (subscription track, $0 APC).
+Reproducible computational workflow for predicting Drug-Induced Liver Injury (DILI) using human STRING v12.0 network proximity features alongside audited cohort and scaffold controls, prepared for *CBMC Bioinformatics (Predictive Toxicology Collection)* (subscription track, $0 APC).
 
 ## Cohort & Scaffold Audit
 - Total audited compounds: 2,079 (1,336 FDA DILIrank v2.0; 743 non-overlapping DILIst external holdout candidates)
