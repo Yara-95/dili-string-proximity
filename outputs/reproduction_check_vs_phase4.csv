@@ -1,0 +1,9 @@
+model,feature_set,phase4_auroc,phase6_oof_auroc,abs_diff
+LogReg,A_baseline,0.6527,0.6527,0.0
+LogReg,B_STRING,0.6865,0.6865,0.0
+HGB,A_baseline,0.6311,0.6311,0.0
+HGB,B_STRING,0.661,0.661,0.0
+XGB,A_baseline,0.6248,0.6248,0.0
+XGB,B_STRING,0.6356,0.6356,0.0
+LGBM,A_baseline,0.6298,0.6298,0.0
+LGBM,B_STRING,0.6676,0.6676,0.0

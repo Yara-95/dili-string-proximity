@@ -1,0 +1,7 @@
+cohort,feature,n,spearman_rho,p_value
+train_dilirank_binary,net_dc,786,-0.0527625260898355,0.13943207288355738
+train_dilirank_binary,net_z,786,-0.4736274595017969,3.405974771640092e-45
+train_dilirank_binary,n_targets_in_string,982,0.9978508999901932,0.0
+external_dilist,net_dc,494,0.060214940723651314,0.18149496767344
+external_dilist,net_z,494,-0.3917709638635819,1.4327625001128328e-19
+external_dilist,n_targets_in_string,743,0.9972049745351885,0.0
